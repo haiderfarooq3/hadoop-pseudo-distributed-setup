@@ -1,0 +1,8 @@
+2026-04-20 11:35:17,679 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-04-20 11:35:18,264 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+--- HDFS root listing ---
+2026-04-20 11:35:18,844 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 3 items
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /input
+drwx------   - haider supergroup          0 2026-04-20 11:34 /tmp
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /user

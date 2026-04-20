@@ -1,0 +1,15 @@
+75185 DataNode
+76657 Jps
+75472 SecondaryNameNode
+75974 NodeManager
+75832 ResourceManager
+73514 RunJar
+74637 NameNode
+---
+Hadoop-specific processes:
+74637 NameNode
+75185 DataNode
+75472 SecondaryNameNode
+75832 ResourceManager
+75974 NodeManager
+76660 Jps

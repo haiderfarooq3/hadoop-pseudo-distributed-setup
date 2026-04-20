@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Lab 02 — Task 11: hdfs-site.xml
+  PDF reference: Configuration File 3.
+  Single-node pseudo-distributed replication factor + name/data dirs.
+  macOS adaptation: Windows C:/hadoop/data/... -> /Users/haider/hadoop-data/...
+-->
+<configuration>
+  <property>
+    <name>dfs.replication</name>
+    <value>1</value>
+  </property>
+  <property>
+    <name>dfs.namenode.name.dir</name>
+    <value>file:///Users/haider/hadoop-data/namenode</value>
+  </property>
+  <property>
+    <name>dfs.datanode.data.dir</name>
+    <value>file:///Users/haider/hadoop-data/datanode</value>
+  </property>
+</configuration>

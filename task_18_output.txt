@@ -1,0 +1,27 @@
+=== NameNode Web UI (http://localhost:9870) ===
+final URL: http://localhost:9870/index.html
+HTTP 200  bytes=1079
+title:
+Hadoop Administration
+snippet:
+The ASF licenses this file to You under the Apache License, Version 2.0
+Hadoop Administration
+
+=== ResourceManager Web UI (http://localhost:8088) ===
+final URL: http://localhost:8088/cluster
+HTTP 200  bytes=14637
+title:
+
+=== Listening TCP ports of Hadoop daemons ===
+java 74637 *:9870
+java 74637 127.0.0.1:9000
+java 75185 *:9864
+java 75185 *:9866
+java 75185 *:9867
+java 75832 *:8030
+java 75832 *:8031
+java 75832 *:8032
+java 75832 *:8033
+java 75832 *:8088
+java 75974 *:8040
+java 75974 *:8042

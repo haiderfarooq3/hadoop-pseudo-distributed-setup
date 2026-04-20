@@ -1,0 +1,29 @@
+# Lab manual (copyrighted)
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Runtime artifacts (bulky / machine-specific)
+*.log
+*.log.*
+kafka_install/
+kafka-logs/
+zookeeper-data/
+
+# Secrets safety net
+.env
+.env.*
+credentials*
+*.pem
+*.key
+
+# Zips
+*.zip
+*.tgz
+*.tar.gz

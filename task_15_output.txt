@@ -1,0 +1,5 @@
+Starting namenodes on [localhost]
+Starting datanodes
+Starting secondary namenodes [Haiders-MacBook-Pro-2.local]
+Haiders-MacBook-Pro-2.local: Warning: Permanently added 'haiders-macbook-pro-2.local' (ED25519) to the list of known hosts.
+2026-04-20 11:34:16,257 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable

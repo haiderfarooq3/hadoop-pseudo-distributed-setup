@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Lab 02 — Task 10: core-site.xml
+  PDF reference: Configuration File 2.
+  Sets HDFS as the default filesystem at hdfs://localhost:9000 and pins
+  hadoop.tmp.dir to a user-owned directory outside the lab submission dir.
+-->
+<configuration>
+  <property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://localhost:9000</value>
+  </property>
+  <property>
+    <name>hadoop.tmp.dir</name>
+    <value>/Users/haider/hadoop-data/tmp</value>
+  </property>
+</configuration>

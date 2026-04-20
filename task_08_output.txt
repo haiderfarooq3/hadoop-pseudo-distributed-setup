@@ -1,0 +1,5 @@
+PATH now contains Hadoop dirs.
+which hadoop: /opt/homebrew/opt/hadoop/libexec/bin/hadoop
+which hdfs:   /opt/homebrew/opt/hadoop/libexec/bin/hdfs
+which start-dfs.sh: /opt/homebrew/opt/hadoop/libexec/sbin/start-dfs.sh
+which start-yarn.sh: /opt/homebrew/opt/hadoop/libexec/sbin/start-yarn.sh

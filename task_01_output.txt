@@ -1,0 +1,5 @@
+lrwxr-xr-x@ 1 haider  admin  28 Feb  9 09:16 /opt/homebrew/opt/openjdk@11 -> ../Cellar/openjdk@11/11.0.30
+---
+openjdk version "11.0.30" 2026-01-20
+OpenJDK Runtime Environment Homebrew (build 11.0.30+0)
+OpenJDK 64-Bit Server VM Homebrew (build 11.0.30+0, mixed mode)

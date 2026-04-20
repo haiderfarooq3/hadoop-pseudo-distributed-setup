@@ -1,0 +1,19 @@
+Installed mapred-site.xml:
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Lab 02 — Task 12: mapred-site.xml
+  PDF reference: Configuration File 4.
+  Routes MapReduce jobs through YARN. The application.classpath uses
+  $HADOOP_MAPRED_HOME (POSIX env syntax) instead of %HADOOP_HOME% (Windows).
+-->
+<configuration>
+  <property>
+    <name>mapreduce.framework.name</name>
+    <value>yarn</value>
+  </property>
+  <property>
+    <name>mapreduce.application.classpath</name>
+    <value>$HADOOP_MAPRED_HOME/share/hadoop/mapreduce/*:$HADOOP_MAPRED_HOME/share/hadoop/mapreduce/lib/*</value>
+  </property>
+</configuration>

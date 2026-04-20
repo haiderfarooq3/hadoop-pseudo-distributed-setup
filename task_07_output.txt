@@ -1,0 +1,15 @@
+HADOOP_HOME set to: /opt/homebrew/opt/hadoop/libexec
+---
+Resolves to: /opt/homebrew/Cellar/hadoop/3.4.2/libexec
+---
+bin
+etc
+hadoop-config.sh
+hadoop-functions.sh
+hdfs-config.sh
+libexec
+logs
+mapred-config.sh
+sbin
+share
+yarn-config.sh

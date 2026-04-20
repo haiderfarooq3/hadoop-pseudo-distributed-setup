@@ -1,0 +1,63 @@
+=== hdfs dfs -ls / ===
+2026-04-20 11:36:04,266 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 4 items
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /input
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /output
+drwx------   - haider supergroup          0 2026-04-20 11:34 /tmp
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /user
+
+=== hdfs dfsadmin -report ===
+2026-04-20 11:36:04,831 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Configured Capacity: 994662584320 (926.35 GB)
+Present Capacity: 732507473828 (682.20 GB)
+DFS Remaining: 732506476544 (682.20 GB)
+DFS Used: 997284 (973.91 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: localhost
+Decommission Status : Normal
+Configured Capacity: 994662584320 (926.35 GB)
+DFS Used: 997284 (973.91 KB)
+Non DFS Used: 262155110492 (244.15 GB)
+DFS Remaining: 732506476544 (682.20 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 73.64%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Apr 20 11:36:03 PKT 2026
+Last Block Report: Mon Apr 20 11:34:12 PKT 2026
+Num of Blocks: 10
+
+
+
+=== hdfs dfs -rm -r /output (demo delete) ===
+2026-04-20 11:36:05,433 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Deleted /output
+
+=== hdfs dfs -ls / (after delete) ===
+2026-04-20 11:36:05,995 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 3 items
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /input
+drwx------   - haider supergroup          0 2026-04-20 11:34 /tmp
+drwxr-xr-x   - haider supergroup          0 2026-04-20 11:35 /user

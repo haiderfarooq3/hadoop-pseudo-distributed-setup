@@ -1,0 +1,17 @@
+Installed yarn-site.xml:
+<?xml version="1.0"?>
+<!--
+  Lab 02 — Task 13: yarn-site.xml
+  PDF reference: Configuration File 5.
+  Enables the MapReduce shuffle service and whitelists env vars for NodeManager.
+-->
+<configuration>
+  <property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+  </property>
+  <property>
+    <name>yarn.nodemanager.env-whitelist</name>
+    <value>JAVA_HOME,HADOOP_COMMON_HOME,HADOOP_HDFS_HOME,HADOOP_CONF_DIR,CLASSPATH_PREPEND_DISTCACHE,HADOOP_YARN_HOME,HADOOP_HOME,PATH,LANG,TZ,HADOOP_MAPRED_HOME</value>
+  </property>
+</configuration>

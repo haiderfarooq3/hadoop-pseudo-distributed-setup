@@ -1,0 +1,23 @@
+PATH updated. $JAVA_HOME/bin contents:
+jar
+jarsigner
+java
+javac
+javadoc
+javap
+jcmd
+jconsole
+jdb
+jdeprscan
+jdeps
+jfr
+jhsdb
+jimage
+jinfo
+jjs
+jlink
+jmap
+jmod
+jps
+---
+which java: /opt/homebrew/opt/openjdk@11/bin/java

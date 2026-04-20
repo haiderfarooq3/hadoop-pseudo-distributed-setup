@@ -1,0 +1,9 @@
+N/A on macOS — winutils.exe / hadoop.dll are Windows-only shims.
+Hadoop ships native POSIX binaries already:
+hadoop
+hdfs
+mapred
+yarn
+---
+Native lib directory:
+ls: /opt/homebrew/Cellar/hadoop/3.4.2/libexec/lib/native/: No such file or directory

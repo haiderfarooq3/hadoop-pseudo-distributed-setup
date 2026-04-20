@@ -1,0 +1,9 @@
+Stopping nodemanagers
+localhost: WARNING: nodemanager did not stop gracefully after 5 seconds: Trying to kill with kill -9
+Stopping resourcemanager
+Stopping namenodes on [localhost]
+Stopping datanodes
+Stopping secondary namenodes [Haiders-MacBook-Pro-2.local]
+2026-04-20 11:36:30,070 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+--- jps after stop ---
+79473 Jps

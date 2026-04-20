@@ -1,0 +1,10 @@
+2026-04-20 11:35:22,078 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+--- /input listing ---
+2026-04-20 11:35:22,726 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 1 items
+-rw-r--r--   1 haider supergroup         57 2026-04-20 11:35 /input/test.txt
+--- cat from HDFS ---
+2026-04-20 11:35:23,283 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Hello Hadoop World
+This is a test file
+Hadoop is working

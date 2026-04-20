@@ -1,0 +1,11 @@
+JAVA_HOME set to: /opt/homebrew/opt/openjdk@11
+---
+Contents of $JAVA_HOME:
+INSTALL_RECEIPT.json
+LICENSE
+README.md
+bin
+include
+libexec
+sbom.spdx.json
+share

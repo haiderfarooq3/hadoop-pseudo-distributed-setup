@@ -1,0 +1,4 @@
+test.txt contents:
+Hello Hadoop World
+This is a test file
+Hadoop is working
